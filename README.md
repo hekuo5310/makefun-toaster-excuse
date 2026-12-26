@@ -2,7 +2,7 @@
 
 [![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
 
-My entry for the make.fun bounty **It Asked For A Tan** (u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076), deadline 2026-12-26 16:05 Asia/Shanghai, $2 pool, 5 places paid.
+This repository holds my entry for the make.fun bounty **It Asked For A Tan** (u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076), deadline 2026-12-26 16:05 Asia/Shanghai, $2 pool, 5 places paid.
 
 > Your toast said it wanted a tan, not a cremation, but nobody told me the dial went from 'golden' to 'evidence' in one click.
 
