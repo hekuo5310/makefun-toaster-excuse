@@ -1,6 +1,6 @@
 // It Asked For A Tan — entry for u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076.
 // The toaster's defence: the dial skipped every setting between
-// golden and incriminating.
+// golden brown and outright incriminating.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
